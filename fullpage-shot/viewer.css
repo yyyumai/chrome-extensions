@@ -1,0 +1,133 @@
+:root {
+  --ink: #16171a;
+  --ink-70: #4a4b50;
+  --mid: #7b7970;
+  --paper: #e5e3dd;
+  --line: #c2beb4;
+  --safelight: #c2352a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic UI",
+    "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 20px;
+  background: var(--ink);
+  color: var(--paper);
+  border-bottom: 3px solid var(--safelight);
+}
+
+.bar__id {
+  min-width: 0;
+  flex: 1;
+}
+
+.eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8d8b84;
+}
+
+.name {
+  margin-top: 3px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: #a4a29a;
+  white-space: nowrap;
+}
+
+.save {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid var(--paper);
+  background: transparent;
+  color: var(--paper);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.save:hover:not(:disabled) {
+  background: var(--safelight);
+  border-color: var(--safelight);
+}
+
+.save:focus-visible {
+  outline: 2px solid var(--safelight);
+  outline-offset: 2px;
+}
+
+.save:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.save__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--safelight);
+}
+
+.save:hover:not(:disabled) .save__dot {
+  background: var(--paper);
+}
+
+.stage {
+  padding: 28px 20px 60px;
+  display: flex;
+  justify-content: center;
+}
+
+#shot {
+  max-width: 900px;
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.notice {
+  padding: 40px 0;
+  color: var(--mid);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+  max-width: 520px;
+}
+
+.notice[data-tone='error'] {
+  color: var(--safelight);
+}

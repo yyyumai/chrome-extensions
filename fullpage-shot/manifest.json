@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Fullpage Shot — ページ全体スクリーンショット",
+  "version": "1.1.0",
+  "description": "表示中のページを上から下までスクロールしながら撮影し、1枚の画像につなげて保存します。",
+  "permissions": ["activeTab", "scripting", "offscreen", "storage"],
+  "action": {
+    "default_title": "ページ全体を撮影",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

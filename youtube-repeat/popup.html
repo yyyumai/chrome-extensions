@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube Repeat</title>
+  <style>
+    body {
+      width: 280px;
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fff;
+      color: #0f0f0f;
+    }
+    h1 {
+      font-size: 16px;
+      margin: 0 0 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon {
+      width: 24px;
+      height: 24px;
+      background: #ff0000;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+    .desc {
+      font-size: 13px;
+      color: #606060;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .features {
+      font-size: 12px;
+      background: #f8f8f8;
+      padding: 10px 12px;
+      border-radius: 8px;
+      line-height: 1.7;
+    }
+    .features strong {
+      color: #0f0f0f;
+    }
+    .footer {
+      margin-top: 12px;
+      font-size: 11px;
+      color: #909090;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <span class="icon">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+        <path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/>
+      </svg>
+    </span>
+    YouTube Repeat
+  </h1>
+  <div class="desc">
+    YouTubeの動画ページに自動でリピート再生コントロールが表示されます。
+  </div>
+  <div class="features">
+    <strong>🔁 ループ</strong>: 動画を無限ループ<br>
+    <strong>A / B</strong>: 現在の再生位置を設定<br>
+    <strong>A-B</strong>: A〜B区間をリピート<br>
+    <strong>クリア</strong>: A-B地点をリセット
+  </div>
+  <div class="footer">
+    YouTubeの動画ページを開いてご利用ください
+  </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>Tempo 設定</title><link rel="stylesheet" href="style.css">
+<body><main><header><img src="48.png" width="34" alt="">Tempo<span>動画の再生設定</span></header>
+<form><section><h2>ショートカット</h2><p>英数字を1文字入力。空欄で無効になります。数値は倍率または秒数です。</p>
+<div id="keys"></div><button type="button" id="add">＋ 操作を追加</button></section>
+<section><h2>動作</h2>
+<label><input type="checkbox" id="audio">音声プレーヤーでも使う</label>
+<label><input type="checkbox" id="remember">最後に指定した速度を次の動画に適用</label>
+<label><input type="checkbox" id="hidden">最初はコントローラーを隠す</label>
+<label><input type="checkbox" id="exclusive">サイト側よりショートカットを優先する</label>
+<h2>除外するドメイン</h2><p>1行に1件。サブドメインも対象です。埋め込みは配信元も指定してください。</p>
+<textarea aria-label="除外するドメイン" id="exclude" placeholder="example.com" rows="3"></textarea></section>
+<footer><button type="button" id="reset">初期値に戻す</button><span role="status"></span><button class="selected">保存</button></footer></form></main>
+<script src="defaults.js"></script><script src="options.js"></script></body></html>

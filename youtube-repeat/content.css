@@ -1,0 +1,102 @@
+/* YouTube Repeat 拡張機能 - スタイル */
+
+.ytr-controls {
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+  padding: 10px 14px;
+  background: var(--yt-spec-badge-chip-background, #f2f2f2);
+  border-radius: 12px;
+  font-family: 'YouTube Sans', Roboto, Arial, sans-serif;
+  color: var(--yt-spec-text-primary, #0f0f0f);
+}
+
+/* ダークモード対応 */
+html[dark] .ytr-controls,
+[dark] .ytr-controls {
+  background: #272727;
+  color: #fff;
+}
+
+.ytr-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ytr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--yt-spec-button-chip-background-hover, #e5e5e5);
+  border: none;
+  border-radius: 18px;
+  color: var(--yt-spec-text-primary, #0f0f0f);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+  font-family: inherit;
+}
+
+html[dark] .ytr-btn,
+[dark] .ytr-btn {
+  background: #3f3f3f;
+  color: #fff;
+}
+
+.ytr-btn:hover {
+  background: #d0d0d0;
+}
+
+html[dark] .ytr-btn:hover,
+[dark] .ytr-btn:hover {
+  background: #505050;
+}
+
+.ytr-btn:active {
+  transform: scale(0.96);
+}
+
+#ytr-controls .ytr-btn.active {
+  background: #ff0000;
+  color: #fff;
+}
+
+#ytr-controls .ytr-btn.active:hover {
+  background: #cc0000;
+}
+
+.ytr-btn svg {
+  flex-shrink: 0;
+}
+
+.ytr-divider {
+  width: 1px;
+  height: 24px;
+  background: rgba(0, 0, 0, 0.15);
+  margin: 0 4px;
+}
+
+html[dark] .ytr-divider,
+[dark] .ytr-divider {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ytr-clear-btn {
+  padding: 8px 12px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* A/B地点が設定済みであることを、両テーマで表示 */
+#ytr-controls .ytr-btn.ytr-point-set {
+  background: #ff0000;
+  color: #fff;
+}
+
+#ytr-controls .ytr-btn.ytr-point-set:hover {
+  background: #cc0000;
+}

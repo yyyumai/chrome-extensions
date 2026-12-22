@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+body{font:14px/1.6 system-ui;margin:0;background:#f2f5f4;color:#152e31}
+main{max-width:620px;margin:40px auto;padding:0 16px}
+header,footer,label{display:flex;align-items:center;gap:10px}
+header{font-size:22px;letter-spacing:-.7px;font-weight:750}
+header span,p,footer span{font-size:12px;color:#516d6d;font-weight:400;letter-spacing:0}
+section,footer{background:white;border:1px solid #dae5e1;border-radius:18px;margin-top:18px;padding:22px}
+h2{font-size:16px;margin:0 0 8px}label{padding:7px 0}label+h2{margin-top:20px}
+input,button,select,textarea{font:inherit;color:inherit;border:1px solid #dbe6e2;padding:7px;border-radius:9px;background:white;min-width:0;accent-color:#137562}
+textarea{width:100%}select:disabled{appearance:none;opacity:1;border-color:transparent}
+button{background:#edf4f1;border:none;cursor:pointer;padding:8px 14px;font-weight:600}
+button:hover{background:#d4efe3}button.selected{background:#133a37;color:#a4ffcf}
+#keys>div{display:grid;grid-template-columns:2fr 1fr 1fr 40px;gap:8px;margin:8px 0}
+#keys input{text-align:center;font-variant-numeric:tabular-nums}
+footer{position:sticky;bottom:8px;justify-content:space-between;padding:14px;box-shadow:0 8px 32px #14342d12}
+.popup{width:316px;padding:18px;background:white}.popup header button{margin-left:auto;font-size:12px}
+output{display:block;font:700 48px/1.8 system-ui;text-align:center;letter-spacing:-2px}
+#speeds{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}#speeds button{padding:10px 0}.popup p{text-align:center;margin:15px 0 0}

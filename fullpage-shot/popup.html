@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Fullpage Shot</title>
+  </head>
+  <body>
+    <main class="panel">
+      <div class="strip" aria-hidden="true">
+        <div class="strip__fill" id="stripFill"></div>
+        <div class="strip__perf"></div>
+      </div>
+
+      <div class="body">
+        <header class="head">
+          <p class="eyebrow">Fullpage Shot</p>
+          <h1 class="title">ページ全体を<br />1枚に撮る</h1>
+        </header>
+
+        <section class="controls">
+          <fieldset class="field">
+            <legend class="label">保存形式</legend>
+            <div class="seg" role="radiogroup" aria-label="保存形式">
+              <label class="seg__item">
+                <input type="radio" name="format" value="png" checked />
+                <span>PNG</span>
+              </label>
+              <label class="seg__item">
+                <input type="radio" name="format" value="jpeg" />
+                <span>JPEG</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <label class="check">
+            <input type="checkbox" id="hideFixed" checked />
+            <span class="check__box" aria-hidden="true"></span>
+            <span class="check__text">
+              追従ヘッダーを隠す
+              <em>2枚目以降で固定表示の要素を消します</em>
+            </span>
+          </label>
+
+          <label class="check">
+            <input type="checkbox" id="preload" checked />
+            <span class="check__box" aria-hidden="true"></span>
+            <span class="check__text">
+              遅延画像を先読みする
+              <em>撮影前に一度ページを流し読みします</em>
+            </span>
+          </label>
+        </section>
+
+        <button class="shutter" id="shoot">
+          <span class="shutter__dot" aria-hidden="true"></span>
+          <span class="shutter__text">撮影する</span>
+        </button>
+
+        <p class="status" id="status" role="status">
+          撮影中はページが自動でスクロールします。
+        </p>
+      </div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
